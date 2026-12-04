@@ -1,144 +1,144 @@
 [[libdmg_hfsplus]]
 arch = "aarch64"
-git-tree-sha1 = "e1ea91a1a44f1d8f15d3e04cd3986dd5c0fb806a"
+git-tree-sha1 = "7221764cb825335d7fcefab61d4bdde712803df1"
 os = "macos"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "53371fbc9a49ddd2108ac63d8a0065b17b21c3bc1699466c48fddb855aa71a6f"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "a44fa1b3e3372183cc932f4a38df5a10bfe516618f5c95a30902bca4653c387d"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.aarch64-apple-darwin.tar.gz"
 [[libdmg_hfsplus]]
 arch = "aarch64"
-git-tree-sha1 = "2fd656839ff5c26f476e9acef8e724747eb27f30"
+git-tree-sha1 = "2b96df6e1f7a35b2460995fa93156aafcdddd452"
 libc = "glibc"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "f76e231df2bddd7fcd1cfa544c765e367fcdfd57c66bdc67519c0dc912ded92c"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "369db9278f8d28d1fe6a7a0490838f3d272d3664b05cdb26561dc42dc389be5b"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.aarch64-linux-gnu.tar.gz"
 [[libdmg_hfsplus]]
 arch = "aarch64"
-git-tree-sha1 = "837f5150899249153588f8bed9ba673dfb913fba"
+git-tree-sha1 = "42fb09b013264fee73f153a5c9b9ceb4c2510fe0"
 libc = "musl"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "2ff5398533ae339a4d9d9f1459d64690df9cea3fef1bb05a9e12b9523bbec34c"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.aarch64-linux-musl.tar.gz"
+    sha256 = "77945ac7dd1839f6e4b0b924d09db945b7fe44225e7b4417dbbdd91ca2502192"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.aarch64-linux-musl.tar.gz"
 [[libdmg_hfsplus]]
 arch = "aarch64"
-git-tree-sha1 = "53198adbabcfee1ddb4d35974032abcf4ccc2ef1"
+git-tree-sha1 = "10a015014299555cf7e13794496de20bbb5ab7b6"
 os = "freebsd"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "9463811d91fbea47f62afaf897611d81f34cfce1e37f5bd1e7a5716ceeede5b8"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "dbfd6bea8067d5772d2cdbff7ccff76c4c4d9e19c65f0bd51aef7de5ec90fd5b"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.aarch64-unknown-freebsd.tar.gz"
 [[libdmg_hfsplus]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "6a28165557293585a1709ea6fb5c798599033a55"
+git-tree-sha1 = "99cce48bedde528b0340d0cf1c6625322bc2b617"
 libc = "glibc"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "460161e11658c433a9a0c818e237bb2030acfb14a8030e269290de3ad033a543"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "776d86a7157374f4889135fdb558dc83bf47da967e30907f7fba2f539ef7e313"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.armv6l-linux-gnueabihf.tar.gz"
 [[libdmg_hfsplus]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "84e0956b14df2c74daccf0df798a7281d060cc41"
+git-tree-sha1 = "cb20f6f8f62724fb543e2958065bbe7c9a450e0e"
 libc = "musl"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "2b1b4a1e8f517ffdae327caff16f95a3cdad2246d2e1685abc5d44332630f571"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "904c46561c05daaa4f472b7e4757b6022a0684cce60ad4da5270226d62d29a7b"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.armv6l-linux-musleabihf.tar.gz"
 [[libdmg_hfsplus]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "a1db30fe49dab7fa365d6116e9f964c355b98936"
+git-tree-sha1 = "8b4cd8b8b58413e0e32d17ddb178efeeae031326"
 libc = "glibc"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "c7f727fb1592c3b1277f718ea14a21381e5ac77f7565a78be63c2b88e80cd81e"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "f405210d486d00d1c23ed5e189c1ae6229ad55afc6eae9b93087f8fc1d31c5ef"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.armv7l-linux-gnueabihf.tar.gz"
 [[libdmg_hfsplus]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "06291097762c9a22c752da6fc91289e222336664"
+git-tree-sha1 = "6fa3e857ef5107ef1e1e7a6501cae2ae92720c17"
 libc = "musl"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "032c65f027918a353d15fd03346f957ff339b5a8638adff0142067fba95e7efb"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "dc539643085076b46f569bd1f356891bc6f4398cd92fb0a0cf36568ce7776072"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.armv7l-linux-musleabihf.tar.gz"
 [[libdmg_hfsplus]]
 arch = "i686"
-git-tree-sha1 = "9a7bfc5ce4822e048b357bf71e38b7d20f6fffa9"
+git-tree-sha1 = "bd0d895ff05bf3ce25ae4d432cacfca2c30e902c"
 libc = "glibc"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "075c1e88a8aef72b443c313bb1813f6ac018e8fde4f55d8279e833537e4f9fc9"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.i686-linux-gnu.tar.gz"
+    sha256 = "f620d3ca6dfca74f851c9acc38640bf470fb125407a04fa9490ef455515d6760"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.i686-linux-gnu.tar.gz"
 [[libdmg_hfsplus]]
 arch = "i686"
-git-tree-sha1 = "5687b18dca3be63e5cc46435319fded65226a6c9"
+git-tree-sha1 = "eeaf4a74fa171a56a196e1a4fb1fd6cf3c413037"
 libc = "musl"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "818d8a3f43b27cd6ce08db796342697bcb78f79a8c6a9be07d55a5c6012de7b4"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.i686-linux-musl.tar.gz"
+    sha256 = "7e2f4d0f5770be92cf1c2c984bbd9505f3e0b6bed5db5ea26c7487312e9150d5"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.i686-linux-musl.tar.gz"
 [[libdmg_hfsplus]]
 arch = "powerpc64le"
-git-tree-sha1 = "0dc9d563607a3b5fdf2279908eeabef64bb94f69"
+git-tree-sha1 = "9c85f96a24797df77a4b494af94fc3d36e45bf1b"
 libc = "glibc"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "b6d65dd82ceced3cbd5d69a7e1f472e0528ee71f9e1e085397ff6689572ec4c4"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "c0b9be1f453f8646f325f1a206e7e3281caee46968f5c65a85dd2358935a8fe0"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.powerpc64le-linux-gnu.tar.gz"
 [[libdmg_hfsplus]]
 arch = "riscv64"
-git-tree-sha1 = "c024e962a96bcd2dd3bdd3bb3993ccdbde8125e7"
+git-tree-sha1 = "78b9e7a6d58ff16b3ea40dedc45c24287b0a7c76"
 libc = "glibc"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "fd863f23a2331a6918db49aab68d902067e4d30ac6678eefa4c831b35f54e91c"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "10e3cee74fc368c63c77189cc5c7e67af1e19a87b86e9f4670df16cf3ceef0a9"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.riscv64-linux-gnu.tar.gz"
 [[libdmg_hfsplus]]
 arch = "x86_64"
-git-tree-sha1 = "1bbfd81ff0e0a4f84866c33ad837d4d345c533ac"
+git-tree-sha1 = "896cd12d9eefaee38422855d8bf9b7614cadba9f"
 os = "macos"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "6ac945134683f48b5b21f1901d09aa9df7087834d855bbc26e51e02e589e4c31"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "f1d755feb928fb35a0efa162eb51843ffe8593ff865ff91b51dbeefc38851614"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.x86_64-apple-darwin.tar.gz"
 [[libdmg_hfsplus]]
 arch = "x86_64"
-git-tree-sha1 = "e6f43b6ef8646286c1ebebadebdce808479b13fb"
+git-tree-sha1 = "3c45ffa85d7b5c9cfcd14009e0984f716ccdb7e3"
 libc = "glibc"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "28ed2d8c91e5aa1fec7448b38419430a3c6fed3fa2bf5f7b3a3494cc9ed91dd7"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "cf1a81eab35035ee1faca1ab4dc8a6f6c81973efa20b5a6eb07de5fac1840dea"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.x86_64-linux-gnu.tar.gz"
 [[libdmg_hfsplus]]
 arch = "x86_64"
-git-tree-sha1 = "3455f1cb838cb0a84f953f08e54708e092d235c6"
+git-tree-sha1 = "bb927fc426388473681c76a78263275979455806"
 libc = "musl"
 os = "linux"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "a16950382f0722656b9a5c95eb2ae8fbfe1219885db8e9c48b1070badb5a6b32"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.x86_64-linux-musl.tar.gz"
+    sha256 = "822d36094a11cf72a0d13d5bf1eb0de9e45611fd43cf0346393213ec9b90af50"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.x86_64-linux-musl.tar.gz"
 [[libdmg_hfsplus]]
 arch = "x86_64"
-git-tree-sha1 = "95afbb783c16419e968d8088a8824ace5ebd0e77"
+git-tree-sha1 = "c94b886a18e8ff4924159d7b0547d6351207fbf1"
 os = "freebsd"
 
     [[libdmg_hfsplus.download]]
-    sha256 = "28c942aee541b195565f0a0d160685ea256e62e1788bbff3762c7dc5c0816cf6"
-    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.0+0/libdmg_hfsplus.v0.5.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "c5e1cb3365c34c75f96502778f2d3b9f939348a2340278b7935503015909676c"
+    url = "https://github.com/JuliaBinaryWrappers/libdmg_hfsplus_jll.jl/releases/download/libdmg_hfsplus-v0.5.1+0/libdmg_hfsplus.v0.5.1.x86_64-unknown-freebsd.tar.gz"
